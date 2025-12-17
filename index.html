@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Electricista en Pamplona y Navarra | NAVARCALANI | Averías 24h</title>
+
+<meta name="description" content="Electricista profesional en Pamplona y Navarra. Averías eléctricas 24h, instalaciones eléctricas, mantenimiento eléctrico, automatismos, domótica, telecomunicaciones y paneles solares.">
+<meta name="keywords" content="electricista Pamplona, electricista Navarra, electricista Beriáin, averías eléctricas 24h, instalaciones eléctricas Pamplona, domótica Navarra, telecomunicaciones Pamplona">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Electrician",
+  "name": "NAVARCALANI",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Calle Bosquecillo 6",
+    "addressLocality": "Beriáin",
+    "addressRegion": "Navarra",
+    "addressCountry": "ES"
+  },
+  "areaServed": "Pamplona y Navarra",
+  "telephone": "+34681817793",
+  "email": "navarcalanilizarazu@gmail.com",
+  "url": "https://www.tudominio.es",
+  "priceRange": "€€",
+  "openingHours": "Mo-Su 00:00-23:59"
+}
+</script>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<style>
+:root{
+  --bg:#f0f2f5;
+  --text:#333;
+  --primary:#062b5c;
+  --yellow:#ffea00;
+  --red:#ff0000;
+  --card:#fff;
+}
+@media(prefers-color-scheme:dark){
+  :root{
+    --bg:#131313;
+    --text:#e1e1e1;
+    --card:#1e1e1e;
+  }
+}
+body{
+  margin:0;
+  font-family:'Segoe UI',sans-serif;
+  background:var(--bg);
+  color:var(--text);
+}
+a{text-decoration:none;color:inherit}
+
+/* ================= PORTADA ================= */
+header{
+  background:var(--primary);
+  min-height:72vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color:#fff;
+}
+.hero{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:70px;
+  max-width:1000px;
+  width:100%;
+  padding:0 40px;
+  margin:0 auto;
+  animation:fadeIn 1.2s ease;
+}
+.hero-left svg{width:220px}
+.bolt{
+  opacity:0;
+  animation:boltOn 1.2s ease .6s forwards;
+}
+.hero-right{text-align:left}
+.hero-right .top{
+  color:var(--yellow);
+  font-size:1.45rem;
+  font-weight:700;
+  letter-spacing:2px;
+}
+.hero-right h1{
+  margin:15px 0 0;
+  font-size:3.4rem;
+  font-weight:900;
+  letter-spacing:3px;
+}
+.hero-right h1 .yellow{color:var(--yellow)}
+.hero-right h1 .red{color:var(--red)}
+.hero-right .bottom{
+  margin-top:20px;
+  color:var(--yellow);
+  font-size:1.35rem;
+  letter-spacing:2px;
+}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+@keyframes boltOn{to{opacity:1;filter:drop-shadow(0 0 10px #ffea00)}}
+@media(max-width:900px){
+  .hero{flex-direction:column;text-align:center;gap:35px}
+  .hero-right{text-align:center}
+}
+
+/* ================= GENERAL ================= */
+nav{text-align:center;margin:25px 0}
+nav a{margin:0 15px;font-weight:600;color:var(--primary)}
+
+.container{
+  max-width:1100px;
+  margin:40px auto;
+  padding:30px;
+  background:var(--card);
+  border-radius:15px;
+  box-shadow:0 8px 20px rgba(0,0,0,.15);
+}
+h2{color:var(--primary)}
+
+/* ================= SERVICIOS ================= */
+.services{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:20px;
+}
+.service{
+  padding:22px;
+  text-align:center;
+  border-radius:16px;
+  background:var(--card);
+  box-shadow:0 6px 18px rgba(0,0,0,.12);
+  opacity:0;
+  transform:translateY(30px);
+  transition:all .7s ease;
+  position:relative;
+}
+.service.visible{
+  opacity:1;
+  transform:none;
+}
+.service::before{
+  content:"";
+  position:absolute;
+  top:0;
+  left:0;
+  height:4px;
+  width:100%;
+  background:linear-gradient(90deg,var(--yellow),var(--primary));
+  opacity:0;
+  transition:.4s;
+}
+.service:hover::before{opacity:1}
+.service:hover{
+  transform:translateY(-6px);
+  box-shadow:0 14px 30px rgba(0,0,0,.2);
+}
+.service i{
+  font-size:44px;
+  color:var(--primary);
+  margin-bottom:12px;
+  transition:.4s;
+}
+.service:hover i{
+  color:var(--yellow);
+  filter:drop-shadow(0 0 6px rgba(255,234,0,.7));
+}
+.service h3{
+  margin-top:5px;
+  font-weight:700;
+  color:var(--primary);
+}
+
+/* ================= BOTONES ================= */
+.whatsapp,.call-btn{
+  position:fixed;
+  right:25px;
+  padding:18px;
+  font-size:28px;
+  border-radius:50%;
+  box-shadow:0 5px 15px rgba(0,0,0,.25);
+}
+.whatsapp{bottom:25px;background:#25D366;color:#fff}
+.call-btn{bottom:95px;background:var(--primary);color:#fff}
+
+footer{
+  text-align:center;
+  padding:20px;
+  background:var(--primary);
+  color:#fff;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="hero">
+    <div class="hero-left">
+      <svg viewBox="0 0 240 320" fill="none">
+        <path d="M120 60 C80 60 60 100 60 135 C60 175 90 195 90 225 H150 C150 195 180 175 180 135 C180 100 160 60 120 60 Z"
+              stroke="white" stroke-width="8"/>
+        <rect x="96" y="225" width="48" height="32" rx="5"
+              stroke="white" stroke-width="6"/>
+        <line x1="102" y1="238" x2="138" y2="238" stroke="white" stroke-width="5"/>
+        <line x1="102" y1="252" x2="138" y2="252" stroke="white" stroke-width="5"/>
+        <circle cx="120" cy="270" r="9" fill="white"/>
+        <polygon class="bolt"
+          points="120,85 102,140 125,140 105,200 150,130 125,130"
+          fill="#ffea00"/>
+      </svg>
+    </div>
+
+    <div class="hero-right">
+      <div class="top">SOLUCIONES ELÉCTRICAS</div>
+      <h1><span class="yellow">NAVAR</span><span class="red">CALANI</span></h1>
+      <div class="bottom">ELECTRIC TECHNICIAN</div>
+    </div>
+  </div>
+</header>
+
+<nav>
+  <a href="#dedicamos">A qué nos dedicamos</a>
+  <a href="#servicios">Servicios</a>
+  <a href="#presupuestos">Presupuestos</a>
+  <a href="#mapa">Dónde estamos</a>
+  <a href="#contacto">Contacto</a>
+</nav>
+
+<div class="container" id="dedicamos">
+<h2>A qué nos dedicamos</h2>
+<p>En <strong>NAVARCALANI</strong> somos especialistas en trabajos eléctricos profesionales para viviendas, comunidades, locales comerciales e industria.</p>
+<p>Ofrecemos un servicio rápido, seguro y de calidad, cumpliendo normativa vigente.</p>
+<p>Averías 24h, instalaciones, mantenimiento, automatismos, domótica y telecomunicaciones en Pamplona y Navarra.</p>
+</div>
+
+<div class="container" id="servicios">
+<h2>Servicios Eléctricos</h2>
+
+<h3>Averías 24h</h3>
+<div class="services">
+  <div class="service"><i class="fas fa-bolt"></i><h3>Cortocircuitos</h3></div>
+  <div class="service"><i class="fas fa-lightbulb"></i><h3>Apagones</h3></div>
+  <div class="service"><i class="fas fa-tools"></i><h3>Averías eléctricas</h3></div>
+</div>
+
+<h3>Montajes eléctricos</h3>
+<div class="services">
+  <div class="service"><i class="fas fa-plug"></i><h3>Instalaciones completas</h3></div>
+  <div class="service"><i class="fas fa-shield"></i><h3>Cuadros eléctricos</h3></div>
+  <div class="service"><i class="fas fa-lightbulb"></i><h3>Iluminación LED</h3></div>
+</div>
+
+<h3>Automatismos eléctricos</h3>
+<div class="services">
+  <div class="service"><i class="fas fa-gear"></i><h3>Monofásico</h3></div>
+  <div class="service"><i class="fas fa-industry"></i><h3>Trifásico</h3></div>
+</div>
+
+<h3>Mantenimiento eléctrico en general</h3>
+<div class="services">
+  <div class="service"><i class="fas fa-building"></i><h3>Comunidades</h3></div>
+  <div class="service"><i class="fas fa-store"></i><h3>Locales comerciales</h3></div>
+  <div class="service"><i class="fas fa-house"></i><h3>Viviendas</h3></div>
+  <div class="service"><i class="fas fa-industry"></i><h3>Industria</h3></div>
+</div>
+
+<h3>Domótica</h3>
+<div class="services">
+  <div class="service"><i class="fas fa-house-signal"></i><h3>Viviendas inteligentes</h3></div>
+  <div class="service"><i class="fas fa-mobile-screen-button"></i><h3>Control remoto</h3></div>
+  <div class="service"><i class="fas fa-sliders"></i><h3>Automatización</h3></div>
+</div>
+
+<h3>Telecomunicaciones</h3>
+<div class="services">
+  <div class="service"><i class="fas fa-satellite-dish"></i><h3>Antenas TV</h3></div>
+  <div class="service"><i class="fas fa-network-wired"></i><h3>Redes de datos</h3></div>
+  <div class="service"><i class="fas fa-wifi"></i><h3>Conectividad</h3></div>
+</div>
+
+<h3>Paneles solares</h3>
+<div class="services">
+  <div class="service"><i class="fas fa-solar-panel"></i><h3>Instalaciones</h3></div>
+  <div class="service"><i class="fas fa-battery-full"></i><h3>Baterías</h3></div>
+</div>
+</div>
+
+<div class="container" id="presupuestos">
+<h2>Consultas y presupuestos</h2>
+<p>Presupuesto rápido por WhatsApp, sin compromiso.</p>
+<a href="https://wa.me/34681817793" target="_blank"
+style="background:#25D366;color:#fff;padding:15px 25px;border-radius:12px;display:inline-block">
+<i class="fab fa-whatsapp"></i> Enviar consulta
+</a>
+</div>
+
+<div class="container" id="mapa">
+<h2>Dónde estamos</h2>
+<p><strong>Calle Bosquecillo 6, Beriáin (Navarra)</strong></p>
+<iframe src="https://www.google.com/maps?q=Calle+Bosquecillo+6+Beriain&output=embed"
+width="100%" height="350" style="border:0;border-radius:15px"></iframe>
+</div>
+
+<div class="container" id="contacto">
+<h2>Contacto</h2>
+<p><strong>David Calani Lizarazu</strong></p>
+<p>📞 681 817 793</p>
+<p>📧 navarcalanilizarazu@gmail.com</p>
+</div>
+
+<footer>
+<span style="color:#ffea00">NAVAR</span>
+<span style="color:#ff0000">CALANI</span> · Electricista Profesional
+</footer>
+
+<a class="whatsapp" href="https://wa.me/34681817793">💬</a>
+<a class="call-btn" href="tel:681817793">📞</a>
+
+<script>
+const services=document.querySelectorAll('.service');
+const observer=new IntersectionObserver(entries=>{
+  entries.forEach(entry=>{
+    if(entry.isIntersecting){
+      entry.target.classList.add('visible');
+    }
+  });
+},{threshold:0.2});
+services.forEach(service=>observer.observe(service));
+</script>
+
+</body>
+</html>
